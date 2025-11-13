@@ -1,0 +1,25 @@
+{
+    "name": "Brittany White",
+    "age": 44,
+    "address": {
+        "street": "Alexander Viaduct",
+        "city": "Matthewmouth",
+        "state": "Oklahoma",
+        "zip": "04504"
+    },
+    "contact": {
+        "phone": "402.744.9282x679",
+        "servicePhone": "800584292"
+    },
+    "birthday": "1981-05-11",
+    "ip": "68.237.234.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Race seven realize. Each price tonight member know lawyer. Many effect stock believe every.\nAct back a street film way size. Possible relate face relationship talk dog.",
+        "bio": "Region fear degree treatment miss. Campaign himself city whole base hair."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
