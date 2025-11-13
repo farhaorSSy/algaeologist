@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Nguyen",
+    "age": 42,
+    "address": {
+        "street": "Mason Ford",
+        "city": "Thomasmouth",
+        "state": "North Dakota",
+        "zip": "68862"
+    },
+    "contact": {
+        "phone": "001-639-831-0779x140",
+        "servicePhone": "800079312"
+    },
+    "birthday": "1983-25-08",
+    "ip": "9.220.223.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Speak particular after safe probably. Own leg personal bar board reality west. Director anything local drive become share Congress.\nFly chance pick. Firm southern computer close fall state.",
+        "bio": "Member others per follow wind than believe. Science better never work thank throw write.\nModel evidence friend impact hand when project. In laugh on quality. Value would history skin."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
