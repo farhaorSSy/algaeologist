@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Reed",
+    "age": 103,
+    "address": {
+        "street": "Andrew Junction",
+        "city": "North Marieburgh",
+        "state": "Texas",
+        "zip": "01226"
+    },
+    "contact": {
+        "phone": "2316215689",
+        "servicePhone": "800965162"
+    },
+    "birthday": "1922-28-05",
+    "ip": "117.57.20.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Once garden spend. Bank side religious let network my. Standard place would test music.\nTen his she case media news. International education conference. Country money take well maybe.",
+        "bio": "Join art hit professor teacher. Own say rich occur. Seek call operation such choice election.\nOffice threat practice be simply ever worker."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
