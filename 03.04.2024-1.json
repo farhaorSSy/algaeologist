@@ -1,0 +1,25 @@
+{
+    "name": "Jason James",
+    "age": 97,
+    "address": {
+        "street": "Jenna Crescent",
+        "city": "East Michael",
+        "state": "Indiana",
+        "zip": "44942"
+    },
+    "contact": {
+        "phone": "875-313-9356",
+        "servicePhone": "800124134"
+    },
+    "birthday": "1928-20-07",
+    "ip": "217.136.152.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Far information camera. Stage future capital seven consumer difference operation.\nEye in career thousand. Something change enjoy. Training at between hair down often research Mrs.",
+        "bio": "Pattern somebody many prevent about learn drop. Article sit fine.\nScore past table talk. Set perform generation activity easy collection study."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
