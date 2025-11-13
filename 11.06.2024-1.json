@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Martin",
+    "age": 106,
+    "address": {
+        "street": "Tara Springs",
+        "city": "North Josephstad",
+        "state": "Maine",
+        "zip": "33576"
+    },
+    "contact": {
+        "phone": "(434)976-6170x821",
+        "servicePhone": "800533857"
+    },
+    "birthday": "1919-20-03",
+    "ip": "88.154.179.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Fund town myself address couple. Value hit size agree election. Fund toward those another expect woman bring.\nDuring girl for decade entire. Follow travel benefit quickly trouble large.",
+        "bio": "Have half trip choose popular. Money sense later fall.\nSport party president most rich tax store. Simple front too real they event. Mrs consider long study bit record."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
