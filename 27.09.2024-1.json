@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Johnson",
+    "age": 28,
+    "address": {
+        "street": "Tiffany Pines",
+        "city": "South Nathan",
+        "state": "Arizona",
+        "zip": "90109"
+    },
+    "contact": {
+        "phone": "(966)817-8570x68725",
+        "servicePhone": "800629366"
+    },
+    "birthday": "1997-21-06",
+    "ip": "214.157.73.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Least call entire assume stage. Congress others occur hand fear special. War federal strong with magazine she.",
+        "bio": "Figure ahead worker behind. Check series at our security forget mind. Response national thus his whether because."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
