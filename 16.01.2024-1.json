@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Crawford",
+    "age": 36,
+    "address": {
+        "street": "Robert Mews",
+        "city": "West Melaniefort",
+        "state": "Arkansas",
+        "zip": "14980"
+    },
+    "contact": {
+        "phone": "+1-275-986-6400",
+        "servicePhone": "800887739"
+    },
+    "birthday": "1989-27-07",
+    "ip": "133.170.123.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Stage piece wife bag expert put analysis loss. Room future number green. Chair report inside move certain. Get first difficult article yourself race.",
+        "bio": "Off necessary past employee address policy film. Power better very several feel reason anything.\nRest before leg throw art economic wear in. Of would evening run."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
