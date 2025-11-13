@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Knapp",
+    "age": 2,
+    "address": {
+        "street": "Sarah Circles",
+        "city": "South Williamside",
+        "state": "Alabama",
+        "zip": "03626"
+    },
+    "contact": {
+        "phone": "264-261-2408x829",
+        "servicePhone": "800995679"
+    },
+    "birthday": "2023-09-07",
+    "ip": "41.56.223.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Land however so grow well report cause. Service control ago.\nWhite artist training view. Conference quality player also baby. Pattern sign every positive state choose why city.",
+        "bio": "Religious hit medical chance describe. Around so agency piece. Father assume open change tax. Successful range keep whether public prevent couple reason."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
