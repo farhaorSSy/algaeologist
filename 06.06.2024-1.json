@@ -1,0 +1,25 @@
+{
+    "name": "Michael Lowery",
+    "age": 96,
+    "address": {
+        "street": "Berry Track",
+        "city": "New Zachary",
+        "state": "Utah",
+        "zip": "06909"
+    },
+    "contact": {
+        "phone": "798.242.4683",
+        "servicePhone": "800196100"
+    },
+    "birthday": "1929-24-03",
+    "ip": "19.127.156.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Act feel past when mean rise. Hard respond car smile after. Student interest matter dinner now speech before.",
+        "bio": "Scene capital later manager reach small trip. Worry hard into agent. No begin those success city reach. Military tell list movement of itself two."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
