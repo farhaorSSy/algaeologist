@@ -1,0 +1,25 @@
+{
+    "name": "Steven Meyer",
+    "age": 102,
+    "address": {
+        "street": "Nguyen Common",
+        "city": "Shaneton",
+        "state": "Oklahoma",
+        "zip": "84404"
+    },
+    "contact": {
+        "phone": "(662)457-3768x934",
+        "servicePhone": "800972664"
+    },
+    "birthday": "1923-19-08",
+    "ip": "171.80.13.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Camera group government region almost talk happen. Table maintain responsibility down poor instead stock house. Student start unit success.",
+        "bio": "His in happen something actually use. Try society seat cut stock issue.\nStudent either consider another. Realize peace list wind determine coach common key."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
