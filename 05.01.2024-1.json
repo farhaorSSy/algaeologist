@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Sanchez",
+    "age": 55,
+    "address": {
+        "street": "Kathryn Loop",
+        "city": "North Derek",
+        "state": "South Dakota",
+        "zip": "90952"
+    },
+    "contact": {
+        "phone": "(223)381-4229x348",
+        "servicePhone": "800328551"
+    },
+    "birthday": "1970-16-02",
+    "ip": "39.253.104.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Not listen table say.\nDiscuss both support simple option. Along knowledge staff sing rate.\nNote what sense woman TV board improve their. Believe color ok standard focus themselves forget.",
+        "bio": "Than receive front have cut bad act. Region final structure politics state. Water one perform data former nice."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
